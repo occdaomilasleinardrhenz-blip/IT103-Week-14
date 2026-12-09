@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Week 14 - Array Methods</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Array Methods, Searching, and Sorting</h1>
+
+    <section class="card">
+        <h2>Add New Student</h2>
+
+        <form id="addForm">
+            <input type="number" id="studentId" placeholder="Student ID" required>
+            <input type="text" id="studentName" placeholder="Student Name" required>
+            <input type="text" id="course" placeholder="Course" required>
+            <input type="number" id="grade" placeholder="Grade" required>
+            <button type="submit">Add Student</button>
+        </form>
+    </section>
+
+    <section class="card">
+        <h2>Search Student</h2>
+        <input type="text" id="searchInput" placeholder="Enter student name">
+        <button id="searchBtn">Search</button>
+        <button id="showAllBtn">Show All</button>
+        <p id="searchMessage"></p>
+    </section>
+
+    <section class="card">
+        <h2>Sort Student Records</h2>
+        <button id="ascendingBtn">Grade Ascending</button>
+        <button id="descendingBtn">Grade Descending</button>
+        <button id="alphabeticalBtn">Alphabetical by Name</button>
+    </section>
+
+    <section class="card">
+        <h2>Student Records</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Course</th>
+                    <th>Grade</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="rows"></tbody>
+        </table>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>
